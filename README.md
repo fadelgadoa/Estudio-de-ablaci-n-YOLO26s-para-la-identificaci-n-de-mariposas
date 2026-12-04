@@ -101,7 +101,7 @@ arq,dataset,semilla,imgsz,batch
 A,AU,43,640,16
 ```
 
-```powershell
+```powershell  
 # un trabajo suelto (entrena y evalúa en natarulis)
 python scripts\ablacion.py job B AU_AL 42 640 16
 # una cola completa (salta lo ya hecho; reanuda con last.pt si se cortó)
@@ -130,9 +130,3 @@ python scripts\estadisticas_articulo.py     # -> analisis_articulo\*.csv (compar
 `resumen_ablacion.csv` (resultados de referencia) se incluye para poder comparar la réplica. Las tablas se regeneran con los comandos anteriores.
 Las cifras de exactitud son sobre `natarulis`; el entrenamiento usa `deterministic=True`, aun así pueden variar levemente entre GPU/controladores.
 
-## Limitaciones conocidas (honestidad de la réplica)
-
-- Rutas absolutas `D:\mariposa\...` en los scripts.
-- `aumentacion.py` contiene solo los parámetros de *aleatorio* (los de *aumentado2* están en el artículo) y no fija semilla: los datasets aumentados **no** se pueden regenerar idénticos.
-- Hay corridas previas (E1/E2 a 640 px) con una partición distinta a la de la ablación; `cuadro.py` las reemplaza por las reentrenadas.
-- No hay manifiesto de la descarga de `natarulis` ni de las licencias.
