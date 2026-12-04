@@ -1,0 +1,6 @@
+﻿ENTORNOS EN D:\mariposa
+- .venv (Python 3.13): UNICO entorno. Torch 2.14.1+cu126, ultralytics 8.4.198, rembg 2.0.86, onnxruntime-gpu 1.31.1. Sirve para SESADRN, YOLO y rembg.
+- Para activar con cache en D: usar activar_yolo.bat (TEMP, TMP, PIP_CACHE_DIR, TORCH_HOME, HF_HOME, U2NET_HOME, YOLO_CONFIG_DIR -> D:\mariposa\_cache).
+- Pesos: D:\mariposa\_cache\yolo26s.pt y yolo26s-cls.pt. Modelos rembg: _cache\u2net\models.
+- Nota: rembg corre en CPU (onnxruntime-gpu pide CUDA 13, torch usa cu126).
+- Nota: opencv-python y opencv-python-headless estan ambos instalados (misma version).

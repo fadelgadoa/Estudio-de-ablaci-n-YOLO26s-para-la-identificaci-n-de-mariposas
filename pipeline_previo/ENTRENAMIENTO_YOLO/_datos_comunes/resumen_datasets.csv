@@ -1,0 +1,19 @@
+especie,exp,train,val,pos_train,pos_val,descartados_pos
+Phoebis sennae,E1,1076,274,386,98,0
+Phoebis sennae,E2,2152,548,772,196,0
+Phoebis sennae,E3,3244,804,1162,288,2
+Hamadryas februa,E1,1076,274,286,68,0
+Hamadryas februa,E2,2152,548,572,136,0
+Hamadryas februa,E3,3246,804,864,198,0
+Hamadryas feronia,E1,1076,274,122,28,0
+Hamadryas feronia,E2,2152,548,244,56,0
+Hamadryas feronia,E3,3246,804,354,96,0
+Dione vanillae,E1,1076,274,100,30,0
+Dione vanillae,E2,2152,548,200,60,0
+Dione vanillae,E3,3246,804,318,72,0
+Danaus gilippus,E1,1076,274,106,22,0
+Danaus gilippus,E2,2152,548,212,44,0
+Danaus gilippus,E3,3246,804,294,90,0
+Pyrisitia leuce,E1,1076,274,76,28,0
+Pyrisitia leuce,E2,2152,548,152,56,0
+Pyrisitia leuce,E3,3246,804,252,60,0

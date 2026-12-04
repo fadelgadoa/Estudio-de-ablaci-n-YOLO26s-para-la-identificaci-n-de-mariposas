@@ -1,0 +1,10 @@
+@echo off
+set TEMP=D:\mariposa\_cache\tmp
+set TMP=D:\mariposa\_cache\tmp
+set PIP_CACHE_DIR=D:\mariposa\_cache\pip
+set TORCH_HOME=D:\mariposa\_cache\torch
+set HF_HOME=D:\mariposa\_cache\hf
+set U2NET_HOME=D:\mariposa\_cache\u2net
+set YOLO_CONFIG_DIR=D:\mariposa\_cache\yolo
+set PYTHONPYCACHEPREFIX=D:\mariposa\_cache\pycache
+call D:\mariposa\.venv\Scripts\activate.bat

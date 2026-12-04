@@ -1,0 +1,46 @@
+# Estrategia: se ignora TODO y se habilita solo el código, las colas y las tablas de resultados.
+# Así nunca se cuelan datasets, fotos, pesos, corridas, logs, entornos o credenciales por accidente.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/docs/
+!/scripts/
+!/pipeline_previo/
+!/cola*.csv
+!/resumen_ablacion.csv
+!/METODOLOGIA_ABLACION.md
+!/AUDITORIA_estado.md
+!/CUADRO_*.md
+!/TABLA_COMPLETA_*
+!/analisis/
+!/analisis_articulo/
+!/datasets/
+# --- dentro de lo habilitado, se excluye lo pesado/no publicable ---
+/datasets/*
+!/datasets/resumen_listas.csv
+/scripts/texto_resultados.tex
+/scripts/armar_articulo.py
+/scripts/chequeo_tex.py
+/analisis_articulo/mplcfg/
+/analisis/val_S/
+*.png
+*.jpg
+*.jpeg
+*.JPG
+*.pt
+*.pth
+*.onnx
+*.zip
+*.pdf
+*.pptx
+*.log
+__pycache__/
+*.pyc
+.venv/
+venv/
+_cache/
+.env
+*.key
+*.pem
+credenciales*

@@ -1,0 +1,50 @@
+arq,detector,dataset,train,val
+A,Phoebis sennae,E1,1082,268
+A,Phoebis sennae,E2,2164,536
+A,Phoebis sennae,E3,3244,804
+A,Phoebis sennae,AU,1082,268
+A,Phoebis sennae,AL,1080,268
+A,Phoebis sennae,AU_AL,2162,536
+A,Phoebis sennae,A_AL,2162,536
+A,Hamadryas februa,E1,1082,268
+A,Hamadryas februa,E2,2164,536
+A,Hamadryas februa,E3,3246,804
+A,Hamadryas februa,AU,1082,268
+A,Hamadryas februa,AL,1082,268
+A,Hamadryas februa,AU_AL,2164,536
+A,Hamadryas februa,A_AL,2164,536
+A,Hamadryas feronia,E1,1082,268
+A,Hamadryas feronia,E2,2164,536
+A,Hamadryas feronia,E3,3246,804
+A,Hamadryas feronia,AU,1082,268
+A,Hamadryas feronia,AL,1082,268
+A,Hamadryas feronia,AU_AL,2164,536
+A,Hamadryas feronia,A_AL,2164,536
+A,Dione vanillae,E1,1082,268
+A,Dione vanillae,E2,2164,536
+A,Dione vanillae,E3,3246,804
+A,Dione vanillae,AU,1082,268
+A,Dione vanillae,AL,1082,268
+A,Dione vanillae,AU_AL,2164,536
+A,Dione vanillae,A_AL,2164,536
+A,Danaus gilippus,E1,1082,268
+A,Danaus gilippus,E2,2164,536
+A,Danaus gilippus,E3,3246,804
+A,Danaus gilippus,AU,1082,268
+A,Danaus gilippus,AL,1082,268
+A,Danaus gilippus,AU_AL,2164,536
+A,Danaus gilippus,A_AL,2164,536
+A,Pyrisitia leuce,E1,1082,268
+A,Pyrisitia leuce,E2,2164,536
+A,Pyrisitia leuce,E3,3246,804
+A,Pyrisitia leuce,AU,1082,268
+A,Pyrisitia leuce,AL,1082,268
+A,Pyrisitia leuce,AU_AL,2164,536
+A,Pyrisitia leuce,A_AL,2164,536
+B,6clases,E1,1082,268
+B,6clases,E2,2164,536
+B,6clases,E3,3244,804
+B,6clases,AU,1082,268
+B,6clases,AL,1080,268
+B,6clases,AU_AL,2162,536
+B,6clases,A_AL,2162,536

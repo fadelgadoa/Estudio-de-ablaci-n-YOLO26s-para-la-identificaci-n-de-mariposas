@@ -1,0 +1,6 @@
+arq,dataset,semilla,imgsz,batch
+B,AU_AL,43,640,16
+B,AU_AL,44,640,16
+B,AU_AL,42,384,16
+B,AU_AL,42,720,16
+B,AU_AL,42,1024,8
