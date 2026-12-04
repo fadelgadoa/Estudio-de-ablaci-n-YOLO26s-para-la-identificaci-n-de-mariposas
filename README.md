@@ -16,7 +16,6 @@ Cada configuración de datos se entrena con tres semillas (42, 43, 44) y varias 
 (3448 fotos de campo de iNaturalist, nunca usadas para entrenar ni validar).
 
 > Guía detallada de requisitos, instalación y orden de ejecución: **[docs/REQUISITOS_Y_ORDEN.md](docs/REQUISITOS_Y_ORDEN.md)**.
-> Descripción metodológica completa: [METODOLOGIA_ABLACION.md](METODOLOGIA_ABLACION.md).
 
 ## Qué NO está en este repositorio (y por qué)
 
@@ -39,19 +38,13 @@ Cada configuración de datos se entrena con tres semillas (42, 43, 44) y varias 
 ├── scripts/                     código de la ablación
 │   ├── ablacion.py              núcleo: listas, entrenar, evaluar, resumen, cola
 │   ├── lanzar_cola.cmd          lanza una cola (Windows) con cachés en D:
-│   ├── esperar_y_correr*.py     encadenan colas sin solapar la GPU
 │   ├── cuadro.py                genera CUADRO_COMPARATIVO_ABLACION.md
 │   ├── analisis_post.py         umbrales, bootstrap, calibración (carpeta analisis/)
-│   ├── estadisticas_articulo.py pruebas estadísticas (carpeta analisis_articulo/)
-│   └── figura_ejemplos.py       figura de ejemplos de las cuatro fuentes
+│   └── estadisticas_articulo.py pruebas estadísticas (carpeta analisis_articulo/)
 ├── pipeline_previo/             código del trabajo previo del que depende la ablación
 │   ├── ENTRENAMIENTO_YOLO/      etiquetado con rembg, splits, orquestador, detector de 6 clases
 │   └── raiz_D_mariposa/         aumentacion.py, SESADRN (split por individuo), activar_yolo.bat
-├── resumen_ablacion.csv         métricas de todas las corridas
-├── TABLA_COMPLETA_*.csv/.md     tabla de entrenamientos (estado y exactitud)
-├── CUADRO_*.md                  cuadros de resultados por fecha
-├── analisis/, analisis_articulo/ salidas de análisis (CSV y md)
-└── datasets/resumen_listas.csv  tamaño de cada lista train/val
+└── resumen_ablacion.csv         métricas de todas las corridas (referencia)
 ```
 
 ### Disposición de carpetas que el código espera
@@ -134,7 +127,7 @@ python scripts\analisis_post.py             # -> analisis\ (umbral, bootstrap, c
 python scripts\estadisticas_articulo.py     # -> analisis_articulo\*.csv (comparaciones contra E3)
 ```
 
-`resumen_ablacion.csv` y las tablas ya calculadas se incluyen en el repositorio, de modo que se pueden revisar sin reentrenar.
+`resumen_ablacion.csv` (resultados de referencia) se incluye para poder comparar la réplica. Las tablas se regeneran con los comandos anteriores.
 Las cifras de exactitud son sobre `natarulis`; el entrenamiento usa `deterministic=True`, aun así pueden variar levemente entre GPU/controladores.
 
 ## Limitaciones conocidas (honestidad de la réplica)

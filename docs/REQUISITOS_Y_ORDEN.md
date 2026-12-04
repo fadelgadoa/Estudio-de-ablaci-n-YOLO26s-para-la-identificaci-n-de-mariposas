@@ -50,7 +50,7 @@ Todos se ejecutan con el Python del `.venv` (`D:\mariposa\.venv\Scripts\python.e
 2. **Aumentados.** `dataset_aumentado_aleatorio`: `python aumentacion.py` desde `D:\mariposa` (necesita carpeta `fondos_nuevos/` con fondos .jpg/.png; no incluida). `dataset_aumentado2`: el mismo script con otros parámetros de escala y desplazamiento (ver README, sección *Aumentados*).
 3. **Cajas y datasets por especie** (en `D:\mariposa\ENTRENAMIENTO_YOLO\_datos_comunes`): `autoetiquetar.py` → `construir_datasets.py` → `generar_scripts.py` → (B) `Detector_6clases\scripts\construir_dataset.py`. Los productos ya incluidos (`cajas_cache.json`, `split_E*.csv`) permiten saltar el autoetiquetado.
 4. **Listas de la ablación:** `python ABLACION_YOLO\scripts\ablacion.py listas`.
-5. **Entrenar y evaluar:** `ABLACION_YOLO\scripts\lanzar_cola.cmd cola` y siguientes (`cola2`, `cola3`, `cola6`, `cola4`, `cola5`, `cola5b`, `cola7`). Una cola a la vez en la GPU; `esperar_y_correr*.py` encadenan.
+5. **Entrenar y evaluar:** `ABLACION_YOLO\scripts\lanzar_cola.cmd cola` y siguientes (`cola2`, `cola3`, `cola6`, `cola4`, `cola5`, `cola5b`, `cola7`). Una cola a la vez en la GPU.
 6. **Consolidar y analizar:** `ablacion.py resumen` → `cuadro.py` → `analisis_post.py` → `estadisticas_articulo.py`.
 
 Ante un corte (apagón, cierre de sesión) basta volver a lanzar la misma cola: salta lo terminado (`metricas.json`) y reanuda con `last.pt`.
